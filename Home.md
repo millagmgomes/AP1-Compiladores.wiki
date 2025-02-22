@@ -1,8 +1,15 @@
+
+***
 # 📜 Compilador PascalLite  
 
-> **Bem-vindo ao Wiki do Compilador PascalLite!**  
-> Este projeto implementa um **compilador para a linguagem PascalLite**, seguindo as especificações do professor.  
+---
+**Repositório:** `AP1-Compiladores`  
 
+👥 **Equipe:** 7 mentes incríveis  
+
+📢 **Dúvidas?** Entre no **grupo do WhatsApp** para discussões e suporte!  
+
+💡 *"Transformando código em conhecimento, um token por vez!"* 🚀  
 ---
 
 ## 🚀 Tecnologias Utilizadas  
@@ -27,3 +34,5 @@ graph TD;
     C -->|Abrir Pull Request| D[Revisão];
     D -->|Merge na Main| E[Issue Fechada];
     E -->|Avisar no WhatsApp 📱| F[Pronto!];
+
+
