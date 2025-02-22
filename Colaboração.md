@@ -19,28 +19,4 @@ Todas as tarefas estão listadas e qualquer pessoa pode escolher a sua. Para iss
 4. A **Mila** (admin do repositório) revisará e aprovará os PRs.
 
 ---
-
-## 🚀 Tarefas Disponíveis na fase 1 - :green_circle:
-
-### 🖥️ **Desenvolvimento**
-- [#6](https://github.com/millagmgomes/AP1-Compiladores/issues/6) **Integração do reconhecimento de palavras reservadas e identificadores**
-- [#4](https://github.com/millagmgomes/AP1-Compiladores/issues/4) **Implementação da remoção de espaços e comentários**
-- [#3](https://github.com/millagmgomes/AP1-Compiladores/issues/3) **Identificação de identificadores**
-- [#2](https://github.com/millagmgomes/AP1-Compiladores/issues/2) **Identificação de números e operadores**
-- [#1](https://github.com/millagmgomes/AP1-Compiladores/issues/1) **Reconhecimento de palavras reservadas**
-
-### 🔗 **Integração**
-- [#6](https://github.com/millagmgomes/AP1-Compiladores/issues/6) **Integração do reconhecimento de palavras reservadas e identificadores** *(conexão de diferentes partes do analisador léxico).*
-
-### 🛠️ **Testes**
-- [#7](https://github.com/millagmgomes/AP1-Compiladores/issues/7) **Revisão e testes do analisador léxico**
-- [#5](https://github.com/millagmgomes/AP1-Compiladores/issues/5) **Tratamento de erros léxicos** *(testes para identificar falhas na análise léxica e validar seu funcionamento).*
-
----
-
-## 📢 Comunicação
-
-A comunicação deve ser feita no **grupo do WhatsApp** para alinhamento de dúvidas, suporte e organização. 
-
-
 🚀 **Bora contribuir e fazer esse projeto crescer juntos!** 🚀
