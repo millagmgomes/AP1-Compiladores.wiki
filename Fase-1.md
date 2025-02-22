@@ -1,4 +1,4 @@
-# 📅 **Calendário - Fase 1: Analisador Léxico**  
+# 📅 **Calendário - :green_circle:  Fase 1: Analisador Léxico**  
 
 📌 **Período:** *21 a 28 de fevereiro*  
 📌 **Objetivo:** Implementação e testes do **analisador léxico** para a linguagem PascalLite.  
