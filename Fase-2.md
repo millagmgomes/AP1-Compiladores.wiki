@@ -1,4 +1,4 @@
-# 🏁 **Fase 2: Analisador Sintático 
+# 🏁 **Fase 2: Analisador Sintático**
 
 📌 **Objetivo:** Implementar e testar o **analisador sintático**, garantindo que o código PascalLite siga a gramática definida.  
 📌 **Organização:** Cada pessoa pode escolher suas tarefas conforme termina sua parte da **Fase 1**.  
