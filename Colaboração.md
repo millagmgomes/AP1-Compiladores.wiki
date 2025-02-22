@@ -1,6 +1,5 @@
-# 📌 Guia de Contribuição ao Repositório
-
-Bem-vindo(a) à nossa colaboração! Este documento explica como você pode participar, escolher tarefas e contribuir para o repositório. Lembrando que você pode pegar qualquer problema(issues) para fazer. 
+# Bem-vindo(a) à nossa colaboração!
+- Este documento explica como você pode participar, escolher tarefas e contribuir para o repositório. Lembrando que você pode pegar qualquer problema(issues) para fazer. 
 
 ## 📌 Como Funciona?
 
