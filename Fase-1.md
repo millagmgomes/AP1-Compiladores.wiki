@@ -3,11 +3,11 @@
 📌 **Período:** *21 a 28 de fevereiro*  
 📌 **Objetivo:** Implementação e testes do **analisador léxico** para a linguagem PascalLite.  
 
-## **🖥️ Desenvolvimento (21 a 25 de fevereiro)**  
-✅ **[#1]** Reconhecimento de palavras reservadas (**21 de fevereiro**)  
-✅ **[#2]** Identificação de números e operadores (**22 de fevereiro**)  
-✅ **[#3]** Identificação de identificadores (**23 de fevereiro**)  
-✅ **[#4]** Implementação da remoção de espaços e comentários (**24 de fevereiro**)  
+## **🖥️ Desenvolvimento**  
+✅ **[#1]** Reconhecimento de palavras reservadas
+✅ **[#2]** Identificação de números e operadores 
+✅ **[#3]** Identificação de identificadores  
+✅ **[#4]** Implementação da remoção de espaços e comentários
 
 ---
 
