@@ -17,7 +17,7 @@
 ---
 
 ## **🛠️ Testes e Revisão (27 a 28 de fevereiro)**  
-✅ **[#5]** Tratamento de erros léxicos 
+✅ **[#5]** Tratamento de erros léxicos    
 ✅ **[#7]** Revisão e testes do analisador léxico  
 
 ---
